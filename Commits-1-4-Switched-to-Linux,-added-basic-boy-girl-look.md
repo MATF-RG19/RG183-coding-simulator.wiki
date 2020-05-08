@@ -3,5 +3,5 @@ Trying to set up the environment on Windows proved increasingly difficult. There
 As for the progress in the 4th commit, I added the basic appearance for the "boy" and "girl" figures.
 
 Current look:
-![](https://ibb.co/dfgdGRz)
+![](https://i.ibb.co/JcQf59M/image.png)
 
