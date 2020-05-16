@@ -1,1 +1,7 @@
-Welcome to the RG183-coding-simulator wiki!
+Table of contents:
+* [Commits 1-4](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commits-1_4-Switched-to-Linux,-added-basic-boy-girl-look)
+* [Commit 5](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-5-Added-colors-to-figures,-started-work-on-floor)
+* [Commit 6](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-6-Added-triangle-carpet)
+* [Commit 7-8](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-7-8-Added-movement)
+* [Commits 9-10](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-9,10-Changed-movement-to-sequence,-added-a-simple-level)
+* [Commits 11-14](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commits-11_14-Print-and-reset-moves,-camera-movement,-animation-tweaks-and-optimizations)
