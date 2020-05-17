@@ -5,4 +5,4 @@ Table of contents:
 * [Commit 7-8](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-7-8-Added-movement)
 * [Commits 9-10](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commit-9,10-Changed-movement-to-sequence,-added-a-simple-level)
 * [Commits 11-14](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commits-11_14-Print-and-reset-moves,-camera-movement,-animation-tweaks-and-optimizations)
-* [Commits 15-19] (https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commits-14_19-better-animations,-more-levels,-level-reset-option-if-the-level-was-failed-and-MORE-LEVELS)
+* [Commits 15-19](https://github.com/MATF-RG19/RG183-coding-simulator/wiki/Commits-14_19-better-animations,-more-levels,-level-reset-option-if-the-level-was-failed-and-MORE-LEVELS)
